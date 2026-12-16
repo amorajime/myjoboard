@@ -1,8 +1,1409 @@
 {
-  "generatedAt": "2026-12-16T01:41:10.834Z",
+  "generatedAt": "2026-12-16T16:25:20.953Z",
   "freshnessDays": 7,
   "storeMaxAgeDays": 60,
   "jobs": [
+    {
+      "id": "enojobs-online-wine-jobs-vineyard-assistant-irrigation-specialist",
+      "source": "EnoJobsOnline",
+      "sourceUrl": "https://enojobs.online/jobs-vacancies/",
+      "url": "https://enojobs.online/wine-jobs/vineyard-assistant-irrigation-specialist/",
+      "title": "Vineyard Assistant/Irrigation Specialist",
+      "company": "Oscar Oliveras",
+      "locationText": "",
+      "country": "",
+      "city": "",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "",
+      "descriptionQuality": "summary",
+      "tags": [
+        "wine"
+      ],
+      "sourceHistory": [
+        "EnoJobsOnline"
+      ]
+    },
+    {
+      "id": "enojobs-online-wine-jobs-vintage-crew-2027",
+      "source": "EnoJobsOnline",
+      "sourceUrl": "https://enojobs.online/jobs-vacancies/",
+      "url": "https://enojobs.online/wine-jobs/vintage-crew-2027/",
+      "title": "Vintage Crew 2027",
+      "company": "Oscar Oliveras",
+      "locationText": "",
+      "country": "",
+      "city": "",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "",
+      "descriptionQuality": "summary",
+      "tags": [
+        "wine"
+      ],
+      "sourceHistory": [
+        "EnoJobsOnline"
+      ]
+    },
+    {
+      "id": "www-mews-com-en-careers-jobs-4861773101-gh-jid-4861773101",
+      "source": "Mews",
+      "sourceUrl": "https://www.mews.com/en/careers",
+      "url": "https://www.mews.com/en/careers/jobs/4861773101?gh_jid=4861773101",
+      "title": "Lead Product Builder - GTM",
+      "company": "Mews",
+      "locationText": "Czechia; Ireland; Spain; Sweden; United Kingdom",
+      "country": "Czechia; Ireland; Spain; Sweden; United Kingdom",
+      "city": "",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Help make the world more hospitable The hospitality industry is uniquely human, and it deserves technology that’s just as inspiring as the people behind it. At Mews, we’re transforming the industry with a platform that helps hotels run smarter, move faster and create better guest experiences. You’ll work with smart, curious people who care deeply about what they do. You’ll have autonomy and the trust to make good decisions and move quickly. And you’ll enjoy a real sense of purpose as you see the impact of what we’re building. If you’re motivated by ownership, curiosity and meaningful impact, and are driven to deliver consistent high performance, you’ll feel at home here. About the role Let's get into the specifics. It’s impossible to capture every nuance of a role – especially at a rapidly",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "travel",
+        "hospitality",
+        "rnd growth",
+        "product"
+      ],
+      "sourceHistory": [
+        "Mews"
+      ]
+    },
+    {
+      "id": "www-mews-com-en-careers-jobs-4962426101-gh-jid-4962426101",
+      "source": "Mews",
+      "sourceUrl": "https://www.mews.com/en/careers",
+      "url": "https://www.mews.com/en/careers/jobs/4962426101?gh_jid=4962426101",
+      "title": "Product Builder - GTM",
+      "company": "Mews",
+      "locationText": "Czechia; Ireland; Spain; Sweden; United Kingdom",
+      "country": "Czechia; Ireland; Spain; Sweden; United Kingdom",
+      "city": "",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Help make the world more hospitable The hospitality industry is uniquely human, and it deserves technology that’s just as inspiring as the people behind it. At Mews, we’re transforming the industry with a platform that helps hotels run smarter, move faster and create better guest experiences. You’ll work with smart, curious people who care deeply about what they do. You’ll have autonomy and the trust to make good decisions and move quickly. And you’ll enjoy a real sense of purpose as you see the impact of what we’re building. If you’re motivated by ownership, curiosity and meaningful impact, and are driven to deliver consistent high performance, you’ll feel at home here. About the role Let's get into the specifics. It’s impossible to capture every nuance of a role – especially at a rapidly",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "travel",
+        "hospitality",
+        "rnd growth",
+        "product"
+      ],
+      "sourceHistory": [
+        "Mews"
+      ]
+    },
+    {
+      "id": "jobs-ashbyhq-com-coachhub-20careers-0f1a1786-0af4-4e17-8dc1-11c74f4b7c48",
+      "source": "CoachHub",
+      "sourceUrl": "https://jobs.ashbyhq.com/CoachHub%20Careers",
+      "url": "https://jobs.ashbyhq.com/CoachHub%20Careers/0f1a1786-0af4-4e17-8dc1-11c74f4b7c48",
+      "title": "Senior Group Accountant (French speaking) (f/m/d)",
+      "company": "CoachHub",
+      "locationText": "Germany (Remote)",
+      "country": "Germany (Remote)",
+      "city": "",
+      "workModel": "remote",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "We’re democratizing growth by making coaching a foundational right for every employee, everywhere. Combining human coaching, behavioral science, and technology - including AIMY™, our AI coach - we empower global enterprises to unlock their full potential. Backed by $330M in funding and a network of 3,500+ coaches across 90+ countries, CoachHub is redefining how the world learns and leads through personal, measurable, and scalable development. Joining us means stepping into a place where ownership is real, curiosity is fuel, and change is the norm. You'll work with teams who support each other, push boundaries, and take pride in building products that genuinely make a difference in people's lives. If you want your work to matter, not just as tasks but as impact felt by people every day, thi",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "ai",
+        "finance · accounting"
+      ],
+      "sourceHistory": [
+        "CoachHub"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8400585-gh-jid-8400585",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8400585/?gh_jid=8400585",
+      "title": "Art Director - Brand",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog’s brand is entering a new chapter, and we’re looking for an Art Director who can help bring it to life at scale. You’ll build the foundational brand systems behind each of our major areas of work, including events, campaigns, product marketing, and digital, so our team, vendors, and partners across the company can move quickly and independently while staying unmistakably Datadog. You’ll take a brief, develop strong concepts, and pitch them with clarity and confidence, then turn the chosen direction into the components, templates, and guidelines that let it scale. This is a highly collaborative role that is equal parts art director and hands-on designer: you’ll set art direction for your area of work, lead a team of brand designers, and do the work alongside them. You’ll partner clo",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "creative marketing",
+        "digital",
+        "marketing"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8238495-gh-jid-8238495",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8238495/?gh_jid=8238495",
+      "title": "Compensation Program Manager",
+      "company": "Datadog",
+      "locationText": "Boston, Massachusetts, USA; New York, New York, USA; San Francisco, California, USA",
+      "country": "USA",
+      "city": "Boston",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "The Team: At Datadog, People Operations is more than just human resources—it’s a data-driven team dedicated to constantly improving the way we hire, develop, and support our most valuable asset: our people. Our People team are strategic problem solvers who work closely with leadership and employees to ensure that Datadog keeps scaling smoothly and remains a great place to work. The Opportunity: As a Compensation Program Manager, you will combine compensation expertise, program management, analytics, systems thinking, and stakeholder management to help build and scale our compensation programs. You will own critical compensation processes from strategy and design through execution, communications, enablement, and continuous improvement. This role is ideal for someone who enjoys both strateg",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "people",
+        "data"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8430192-gh-jid-8430192",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8430192/?gh_jid=8430192",
+      "title": "Curriculum Manager, Product",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog is looking for a Curriculum Manager to build and manage the product curriculum that teaches our global Sales and CS teams to understand, position, and demo Datadog’s products, from core observability to new launches and emerging products. Reporting to the Senior Manager, Sales Enablement Curriculum, you’ll work across a cross-functional Enablement team and Product Marketing to build learning experiences that hold up in front of customers: objectives, practice, assessment, and the content that carries them. You’ll start from what sellers need to do with a product, not what the product can do, and make sure every learning experience ties to a real moment in the sales motion. You’ll own the product learning that role-specific journeys draw on, working alongside the curriculum managers",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "gtm enablement",
+        "marketing",
+        "sales"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8242795-gh-jid-8242795",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8242795/?gh_jid=8242795",
+      "title": "Event Marketing Manager - Global Sponsorships (NAMER/LATAM)",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "We are a fast-moving, analytically driven B2B marketing team. We show innovative companies how they can improve their applications and get to market faster. We do hundreds of events, thousands of marketing campaigns, research and evangelize ideas that move our industry forward, and more. We are a team of innovators that take exciting and unexpected ideas and bring them to life – and have fun while doing it! Datadog is seeking an Event Marketing Manager to join our high-performing team and support third-party events and tradeshows across the North America and Latin America regions. As a key member of Datadog's Event Marketing team – the driving force behind our high-impact, experiential marketing programs – you will play a critical role in executing best-in-class events that generate leads,",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "event marketing",
+        "marketing"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-7526356-gh-jid-7526356",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/7526356/?gh_jid=7526356",
+      "title": "Field CTO (Japan)",
+      "company": "Datadog",
+      "locationText": "Tokyo, Japan",
+      "country": "Japan",
+      "city": "Tokyo",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "We are Datadog's in-house product experts. The Technical Solutions (TS) team enables Datadog's worldwide growth by educating potential clients and ensuring that existing customers are happy and successful. Field CTOs are part of the broader Product Solutions Architecture (PSA) organization, serving as technical multipliers and trusted advisors to our customers' most senior decision makers and key executive stakeholders. They align customer ambitions with Datadog’s technology roadmap, enabling digital transformation while driving sustained growth for both our customers and Datadog. As Datadog continues to scale, we are creating a Field CTO role to lead our GTM technical strategy for the entire Japan region - establishing thought leadership, building the long-term strategic case for Datadog,",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product solutions architecture",
+        "product",
+        "digital"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-7703553-gh-jid-7703553",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/7703553/?gh_jid=7703553",
+      "title": "Field CTO (Japan)",
+      "company": "Datadog",
+      "locationText": "Tokyo, Japan",
+      "country": "Japan",
+      "city": "Tokyo",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Field CTOはDatadogの社内プロダクトエキスパートとして、Technical Solutions（TS）チームを通じて、見込み顧客への提案活動および既存顧客の成功支援を行い、Datadogのグローバルな成長を支えています。 Field CTOは、Product Solutions Architecture（PSA）組織の一員として、技術的な知見をもとにお客様の経営層や意思決定者に対する信頼できるアドバイザーとして活動します。お客様のビジネス目標とDatadogのプロダクト戦略を結びつけ、デジタルトランスフォーメーションの推進と、双方にとっての持続的な成長の実現に貢献します。 Datadogのさらなる事業拡大に伴い、日本市場全体のGo-To-Market（GTM）における技術戦略をリードするField CTOポジションを新設します。本ポジションでは、業界におけるリーダーシップの確立（対外発信・エバンジェリズム）、中長期的な戦略的価値提案の推進、ならびに市場におけるプレゼンスの拡大を担っていただきます。 Datadogでは、オフィスカルチャーを大切にしています。オフィスで築かれる人間関係やコラボレーション、そしてそこから生まれる創造性に価値を置いています。当社はハイブリッドワーク体制を採用しており、Datadogの社員一人ひとりが自分に最適なワークライフバランスを実現できるようにしています。 What You’ll Do: C-Level: CIO／CTO／CEO／CISOレベルの顧客および見込み顧客のエグゼクティブに対し、戦略的なアドバイザーとして、オブザーバビリティの導入プロセス、投資判断、運用定着に至るまでを戦略的に支援する。 GTM: 顧客とのエンゲージメントを通じて、業界特有のトレンドやその影響・可能性を特定し、Product、GTM、BVA、Archit",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product solutions architecture"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8261223-gh-jid-8261223",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8261223/?gh_jid=8261223",
+      "title": "Manager I, Engineering - Language Platform",
+      "company": "Datadog",
+      "locationText": "Lisbon, Portugal",
+      "country": "Portugal",
+      "city": "Lisbon",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Application Performance Monitoring (APM) is one of Datadog’s premier products that helps developers see inside complex distributed systems. Our SDKs are both the delivery vehicle for APM and the platform on which all of Datadog’s service and app based products (e.g. Application Security Management, Profiling, Data Stream Monitoring…) are delivered. We believe our SDKs are one of our technical moats and are a key competitive advantage for APM and Datadog more broadly. They’re also open-source. Leading the evolution of our SDKs is a technically demanding and highly collaborative effort. You’ll work with language experts to deliver cutting-edge observability products across our 9 supported languages, with industry leading performance and a world class developer experience. You’ll rethink our ",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "leadership",
+        "data",
+        "engineering"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8260933-gh-jid-8260933",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8260933/?gh_jid=8260933",
+      "title": "Manager I, Engineering - Language Platform",
+      "company": "Datadog",
+      "locationText": "Madrid, Spain; Paris, France",
+      "country": "France",
+      "city": "Madrid",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Application Performance Monitoring (APM) is one of Datadog’s premier products that helps developers see inside complex distributed systems. Our SDKs are both the delivery vehicle for APM and the platform on which all of Datadog’s service and app based products (e.g. Application Security Management, Profiling, Data Stream Monitoring…) are delivered. We believe our SDKs are one of our technical moats and are a key competitive advantage for APM and Datadog more broadly. They’re also open-source. Leading the evolution of our SDKs is a technically demanding and highly collaborative effort. You’ll work with language experts to deliver cutting-edge observability products across our 9 supported languages, with industry leading performance and a world class developer experience. You’ll rethink our ",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "leadership",
+        "data",
+        "engineering"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8102794-gh-jid-8102794",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8102794/?gh_jid=8102794",
+      "title": "Manager I, Engineering - Sensitive Data Scanner",
+      "company": "Datadog",
+      "locationText": "Paris, France",
+      "country": "France",
+      "city": "Paris",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "We’re looking for an Engineering Manager to lead our Sensitive Data Scanner (SDS) Telemetry team. The SDS group’s mission is to be the world’s easiest-to-use tool to discover, classify, manage, and report sensitive data risks across cloud, on-premise, and code environments. This team builds and scales the detection capabilities that scan all telemetry data flowing into Datadog — logs, APM spans, and RUM events — operating in streaming, at processing time, and at very large scale. You’ll lead a small, close-knit team based in Paris, with the opportunity to shape how the team grows as SDS Telemetry’s scope expands. It’s a chance to combine hands-on technical leadership with direct customer and product impact in the security and observability space. At Datadog, we place value in our office cu",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "leadership",
+        "data"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8128810-gh-jid-8128810",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8128810/?gh_jid=8128810",
+      "title": "Manager, Internal Product Analytics",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "The Internal Product Analytics (IPA) team is the analytics backbone of Datadog's Product organization. With over thirty products on a single platform, IPA gives PMs and leadership the data, tooling, platform, and analysis they need to make good decisions. The team owns the recurring analytical work the Product org runs on and builds the AI-first workflows that make that analysis faster and more consistent across the org. As Manager of the Internal Product Analytics team, you will directly manage a team of data analysts, partner closely with the PMs your team serves, and partner with the associated platform engineering teams. You will set the direction for how the team delivers analysis, builds AI-first tooling, and partners across functions. This is a role for someone who works well across",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product management",
+        "data"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8471177-gh-jid-8471177",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8471177/?gh_jid=8471177",
+      "title": "Partner Marketing Manager - Technology Partnerships",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog is seeking a Partner Marketing Manager, Technology Partnerships to lead co-marketing programs with our Independent Software Vendor (ISV) and frontier AI lab partners. In this role, you will be the primary marketing counterpart to our Technology Partnerships team, owning strategy and execution for joint marketing programs, launches, and co-sell campaigns with the technology companies our customers build on and alongside, including leading model providers. This is a highly cross-functional individual contributor role that requires equal comfort with big-picture strategy and day-to-day execution. You will be responsible for planning and running joint marketing programs, driving awareness and adoption of partner integrations, and developing AI-powered processes that increase the effici",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "partner marketing",
+        "marketing"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8438412-gh-jid-8438412",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8438412/?gh_jid=8438412",
+      "title": "Product Manager II, OpenTelemetry",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog is looking for a Product Manager II to help customers run OpenTelemetry collectors at scale. You will own key parts of the Datadog Distribution of OpenTelemetry (DDOT) Collector: how customers deploy it, onboard to it, manage it, and keep it current with upstream releases. DDOT gives customers an upstream-compatible, OpenTelemetry-native way to collect telemetry and send it to Datadog, with the performance, security, and support teams expect from an enterprise distribution. You will set priorities with the Collector engineering team and the OpenTelemetry product lead, and ship them with Fleet Automation, APM, Infrastructure, and go-to-market teams. You will own day-to-day execution for the DDOT Collector with engineering, and help prioritize its work as it takes on more capabilitie",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product management",
+        "product"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8437666-gh-jid-8437666",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8437666/?gh_jid=8437666",
+      "title": "Product Manager II - Real User Monitoring",
+      "company": "Datadog",
+      "locationText": "Paris, France",
+      "country": "France",
+      "city": "Paris",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog Real User Monitoring (RUM) provides deep insight into frontend applications’ availability and performance. With Datadog RUM, customers monitor the health of their user experiences in real time and across all types of devices and frameworks: web, mobile, smartTVs, etc. Their frontend issues are correlated with backend telemetry (traces, logs, infrastructure metrics, database queries, etc.), their synthetic tests, and business data in a single place to quickly identify and troubleshoot issues across their stack. As a Product Manager for RUM, you will build solutions that help customers onboard to RUM and expand usage in the most efficient and scalable way, ensure experience consistency throughout the product, build intelligence based on availability and performance data, and work clo",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product management",
+        "product",
+        "digital",
+        "data"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-7759965-gh-jid-7759965",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/7759965/?gh_jid=7759965",
+      "title": "Product Marketing Manager",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Are you passionate about solving the technical problems that developers face on a daily basis? Are you looking for a place where you can grow your product marketing career and put your own stamp on how work gets done in the future? Datadog’s Product Marketing Managers get to work across new products and features that are mission critical to our customers' success and impact all areas of the business to help move Datadog forward. You’ll own go-to-market strategy for a portion of Datadog’s solutions, crafting narratives tailored for customers migrating to the cloud, and partnering closely with Datadog’s product, marketing, and sales teams to drive growth. This is a high-impact opportunity to scale Datadog’s product suite. At Datadog, we place value in our office culture - the relationships a",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product marketing",
+        "marketing",
+        "sales"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-7555575-gh-jid-7555575",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/7555575/?gh_jid=7555575",
+      "title": "Product Strategy and Corporate Development Lead, AI",
+      "company": "Datadog",
+      "locationText": "San Francisco, California, USA",
+      "country": "USA",
+      "city": "San Francisco",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog is seeking a highly motivated Senior Corporate Development Lead to drive our AI product strategy, build strong relationships across the founder and VC ecosystem, and support high-impact initiatives including acquisitions, venture investments, and startup partnerships. You will be part of a small, high-visibility team that reports directly to Datadog’s Founder/CEO. The ideal candidate is passionate about AI and developer tools, comfortable rolling up their sleeves, and excited to operate in a fluid, technically demanding environment. You will support evaluations, source promising AI startups, collaborate closely with internal product and engineering leaders, and help position Datadog as the preferred partner for the next generation of founders. This role is ideal for someone who is ",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "corporate development",
+        "engineering"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8011158-gh-jid-8011158",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8011158/?gh_jid=8011158",
+      "title": "Product Strategy and Corporate Development Lead, AI",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog is seeking a highly motivated Senior Corporate Development Lead to drive our AI product strategy, build strong relationships across the founder and VC ecosystem, and support high-impact initiatives including acquisitions, venture investments, and startup partnerships. You will be part of a small, high-visibility team that reports directly to Datadog's Founder/CEO. The ideal candidate is passionate about AI and developer tools, comfortable rolling up their sleeves, and excited to operate in a fluid, technically demanding environment. You will support evaluations, source promising AI startups, collaborate closely with internal product and engineering leaders, and help position Datadog as the preferred partner for the next generation of founders. This role is ideal for someone who is ",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "corporate development",
+        "engineering"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8448593-gh-jid-8448593",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8448593/?gh_jid=8448593",
+      "title": "Program Manager - Technical Solutions Enablement",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "hybrid",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "The Technical Solutions (TS) Enablement team empowers Datadog’s global post-sales organization—including Support, Customer Success, and Sales Engineering—with the skills, tools, and resources they need to deliver world-class customer outcomes. As a TS Enablement Program Manager, you’ll own the design and execution of enablement programs that drive meaningful change across the TS organization. You’ll define strategy, lead cross-functional projects, partner with senior stakeholders, and build the systems, content, and training needed to ensure changes are adopted at scale. At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life har",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "gtm enablement",
+        "marketing",
+        "sales"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8349721-gh-jid-8349721",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8349721/?gh_jid=8349721",
+      "title": "Senior Demand Generation Marketing Manager – Integrated Campaigns",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "hybrid",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog is looking for an experienced Senior Demand Generation Marketing Manager – Integrated Campaigns to strategize and execute full-funnel campaigns for a portfolio of key products. You will act as the bridge between product marketing, sales, and global marketing functions, driving how your products go to market across every channel. Further, you will define the reporting, measurement, and orchestration of these programs and report their pipeline impact to marketing and sales leadership. At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them. What You’ll Do: Build and run integrated campaign plans ",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "demand generation",
+        "marketing",
+        "sales"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8223855-gh-jid-8223855",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8223855/?gh_jid=8223855",
+      "title": "Senior Design Manager - Design Systems",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "The way products get built is changing. Agents write a growing share of shipped interfaces, designers work in code, and a design system's output is bigger than a component library. At Datadog we're redefining ours for that world, and evolving how the product looks and feels at the same time. DRUIDS is the design system behind every Datadog surface, used daily by more than a hundred designers and thousands of engineers across thirty-plus products. You'll lead the team that owns it: designers and design engineers who set the system's direction, hold the quality bar for what ships, and build the tools that make designing in code the default way to work. The team partners closely with product designers, frontend engineers and PMs across the company. This is a hands-on leadership role in a tech",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product design"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8416965-gh-jid-8416965",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8416965/?gh_jid=8416965",
+      "title": "Senior Director, Growth Marketing",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA; San Francisco, California, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog is seeking a strategic, visionary, and results-driven Senior Director, Growth Marketing to lead customer acquisition and conversion across the full product-led growth funnel - from initial discovery and website engagement through free trial, activation, and conversion to a paying customer. This leader will define the vision, strategy, and operating model for Datadog’s growth marketing programs, spanning organic search (SEO), AI and LLM discoverability (AEO/GEO), trial experience optimization, and lifecycle marketing. They will establish investment priorities, identify new growth opportunities, and drive measurable improvements in customer acquisition, engagement, and conversion. You will shape Datadog’s long-term organic growth strategy, build a culture of data-driven experimentati",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "demand generation",
+        "data",
+        "marketing"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-7583609-gh-jid-7583609",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/7583609/?gh_jid=7583609",
+      "title": "Senior Director, Product Management - Platforms",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog is seeking a Senior Director of Product Management for Platforms to lead the internal platforms that power our global engineering organization. This is both a customer and internal platform leadership role, focused on enabling Datadog customers to maximize value with Datadog but also to enable other Datadog products to build, scale, and operate products efficiently and reliably. In this role, you will bring a combination of technical expertise, product management experience, and a deep understanding of platform and shared capabilities to help Datadog grow its leadership position. You will lead a team of product managers and collaborate with senior leadership in product, engineering and design. Your scope includes driving product features shared across all Datadog but also large-sca",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product management"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8221667-gh-jid-8221667",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8221667/?gh_jid=8221667",
+      "title": "Senior Group Manager, Experience Design",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "As Senior Group Manager of Experience Design on Datadog's Web Experience team, you will lead and grow the Experience Design group while remaining hands-on with the web experiences that matter most to our customers and business. You will manage two designers today and help shape how the team scales over time. You will set a high bar for craft and execution across research, journey mapping, interaction design, prototyping, implementation, and post-launch quality. You will also evolve AI-assisted and code-connected design workflows, partnering closely with Product Marketing, Growth, Web Engineering, and Web Content Engineering to move from ideas to shipped experiences. At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "creative marketing",
+        "digital",
+        "marketing"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8139190-gh-jid-8139190",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8139190/?gh_jid=8139190",
+      "title": "Senior Partner Marketing Manager",
+      "company": "Datadog",
+      "locationText": "Bangalore, India",
+      "country": "India",
+      "city": "Bangalore",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog is seeking a Senior Partner Marketing Manager, India to build and lead our go-to-market strategy with key partners across the India region. In this role, you will be the primary marketing driver for our channel and cloud partner ecosystem in India, working closely with the APJ partner marketing team and Channels & Alliances sales to design a prescriptive, regionally-tailored partner strategy that accelerates pipeline and revenue growth. You will join a growing APJ partner marketing organization — currently made up of an APJ lead based in Singapore and individual contributor managers covering ANZ, ASEAN, Korea, and Tokyo — and play a critical role in scaling Datadog's presence in one of our most strategic growth markets. At Datadog, we place value in our office culture - the relatio",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "partner marketing",
+        "marketing",
+        "sales"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-7947683-gh-jid-7947683",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/7947683/?gh_jid=7947683",
+      "title": "Senior Platform Product Manager - AI SDLC Trusted Throughput",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "As a Senior Platform Product Manager focused on AI SDLC Trusted Throughput, you will define and drive the product strategy for enabling safe, reliable software delivery at AI-native scale across Datadog’s Internal Developer Platform. As AI accelerates development velocity and system complexity, you will help evolve SDLC systems from human-supervised workflows to platforms with built-in safety, observability, and correctness guarantees. You will partner closely with engineering, security, and developer platform teams to improve deployment reliability, operational visibility, and governance while enabling both engineers and AI agents to move quickly with confidence. This role offers the opportunity to shape foundational developer infrastructure and influence how AI-powered software delivery ",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product management",
+        "product",
+        "engineering"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8414413-gh-jid-8414413",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8414413/?gh_jid=8414413",
+      "title": "Senior Platform Product Manager, FinOps",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "hybrid",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "As a Senior Platform Product Manager for FinOps, you will drive the vision, roadmap, and product outcomes for how Datadog understands and acts on its infrastructure costs. Your customers are Datadog's engineers, Finance team and product managers. You will make complex cost data useful in their daily decisions: what changed, why it changed, what happens next, and what to do about it. You will enable intuitive cost allocation, explanation, and forecasting experiences, and connect internal needs with Datadog's Cloud Cost Management product. At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them. What You",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product management",
+        "product",
+        "data"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8267546-gh-jid-8267546",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8267546/?gh_jid=8267546",
+      "title": "Senior Product Manager - Agent Observability",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "As organizations move AI agents from experimentation into production, engineering teams need to understand whether those agents are accurate, reliable, performant, and cost-effective. Datadog Agent Observability helps teams understand, evaluate, and improve AI agents across the development lifecycle. By connecting agent traces and evaluations with full-stack production telemetry, Datadog gives teams the context they need to understand agent behavior and resolve problems quickly. As the Product Manager for Agent Observability, you will own capabilities that help customers develop and operate reliable AI agents. You will spend significant time with customers, learn how they work, identify their most important problems, and translate those insights into a clear product strategy and roadmap. T",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product management",
+        "product"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8028422-gh-jid-8028422",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8028422/?gh_jid=8028422",
+      "title": "Senior Product Manager - Application Performance Monitoring",
+      "company": "Datadog",
+      "locationText": "Paris, France",
+      "country": "France",
+      "city": "Paris",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "At Datadog, we're on a mission to build the best platform in the world for engineers to understand and scale their systems, applications, and teams. We operate at high scale, enabling seamless collaboration and problem-solving among Dev, Ops, and Security teams globally for tens of thousands of companies. Our engineering culture values pragmatism, honesty, and simplicity to solve hard problems the right way. APM at Datadog is on its way to redefine how users interact with their telemetry. We are integrating intelligence directly into troubleshooting workflows to help engineers find root causes faster, navigate complex distributed systems seamlessly, and optimize application performance with minimal cognitive load. APM provides deep visibility from end-user interactions to backend services ",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product management",
+        "product"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8335047-gh-jid-8335047",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8335047/?gh_jid=8335047",
+      "title": "Senior Product Manager, Chat, Video, and Collaboration Integrations",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "As the Senior Product Manager for Chat, Video and Collaboration Integrations, you will own and lead the development of integrations that connect Datadog with the tools engineers use every day, such as Slack, Microsoft Teams, Google Chat, Zoom, Google Meet, ServiceNow, Jira and Linear. You will ensure that teams can receive alerts and notifications, collaborate in channels and meetings, take action on Datadog data, and manage tickets with bi-directional syncing between Datadog and external platforms. Products across Datadog, including Incident Response, Security, Alerting, and Bits AI, use these integrations to meet teams in their existing workflows. Linking these tools with Datadog streamlines communication, accelerates issue resolution, and enhances system visibility. These integrations a",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product management",
+        "product",
+        "data"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8113654-gh-jid-8113654",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8113654/?gh_jid=8113654",
+      "title": "Senior Product Marketing Manager",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Are you passionate about solving the technical problems that developers face on a daily basis? Are you looking for a place where you can grow your product marketing career and put your own stamp on how work gets done in the future? Datadog’s Product Marketing Managers get to work across new products and features that are mission critical to our customers' success and impact all areas of the business to help move Datadog forward. You’ll own go-to-market strategy for a portion of Datadog’s solutions, crafting narratives tailored for customers migrating to the cloud, and partnering closely with Datadog’s product, marketing, and sales teams to drive growth. This is a high-impact opportunity to scale Datadog’s product suite. At Datadog, we place value in our office culture - the relationships a",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product marketing",
+        "marketing",
+        "sales"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8121553-gh-jid-8121553",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8121553/?gh_jid=8121553",
+      "title": "Senior Product Marketing Manager - Incident Response",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA; San Francisco, California, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog Incident Response is an end-to-end incident operations solution native to Datadog’s unified observability and security platform. It brings the entire incident lifecycle — from alert to resolution — together in one place so engineers can respond fast with confidence instead of losing time switching between disconnected monitoring, paging, and incident tools. As a Senior Product Marketing Manager (PMM) - Incident Response, you will develop go-to-market strategy for new products and features, create the content that enables our sales and partner teams, and touch on all areas of the business while helping move Datadog forward. We give our Product Marketing Managers the opportunity to collaborate, investigate, and idealize how we can gear our product strategy to yield the highest result",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product marketing",
+        "marketing",
+        "sales"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8100001-gh-jid-8100001",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8100001/?gh_jid=8100001",
+      "title": "Senior Staff Product Designer, Design Lab",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog is entering a new chapter in how our product looks, feels, and operates. Our Design Lab is defining a new visual direction for the platform, and we’re looking for a Senior Staff Visual Product Designer to help turn that direction into a coherent product experience. Datadog is dense, technical, and used by people working through complex problems—often under real pressure. The challenge is not simply applying a new aesthetic. It is rethinking hierarchy, layout, navigation, interaction, and product patterns so the experience becomes clearer, more cohesive, and more expressive without losing the power our users rely on. This is a hands-on product design leadership role for someone who combines strong visual judgment with deep product and systems thinking. You’ll work alongside visual d",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product design"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8141670-gh-jid-8141670",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8141670/?gh_jid=8141670",
+      "title": "Senior Technical Program Manager",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "TPMs at Datadog see the problems hiding between teams, engineer away the work that shouldn’t require humans, and drive the company’s most technically complex and consequential bets to completion. Technical Program Management at Datadog operates at the intersection of engineering depth and organizational reach by driving high priority, cross-functional programs that are too complex and consequential for any single team to own. We partner with engineering on solving deeply technical problems at scale by connecting the people, decisions, and context to move Datadog's most important work forward. We build the systems and automation that make entire classes of program work self-executing. We are in the architecture conversation early, earning trust through technical judgment. We use AI to surfa",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "dev eng",
+        "engineering"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8335306-gh-jid-8335306",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8335306/?gh_jid=8335306",
+      "title": "Senior UX Researcher, Core Pillars",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog is looking for a Senior UX Researcher to shape strategically important products across Core Pillars. The researcher’s initial focus will be Agent Console, an emerging product area helping teams understand and improve the performance, usage, cost, reliability, and business value of AI agents. As priorities evolve, the role may support other product areas within Core Pillars. You’ll establish a foundational understanding of our users while supporting product and design decisions happening today. This is a high-autonomy individual contributor role for someone who thrives in technically complex, quickly evolving environments and wants to build a durable research program and not simply execute a queue of studies. At Datadog, we place value in our office culture - the relationships and c",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product design"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8350101-gh-jid-8350101",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8350101/?gh_jid=8350101",
+      "title": "Senior Video Editor",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Datadog is the observability and security platform for cloud applications. Engineers at tens of thousands of companies use us to understand what their systems are doing in real time. We are a public company with the pace and ambition of a much smaller one, and we build products for a technical audience that has very little patience for marketing fluff. We are hiring a Senior Video Editor to join our video team and own video end to end — from concept and script through edit, motion, color, and final delivery. You will work across two kinds of content: brand and marketing video (campaigns, customer stories, event films, social and paid cutdowns) and product and technical video (launch films, feature demos, release explainers, conference keynote support). You will partner closely with brand d",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "creative marketing",
+        "marketing"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8337954-gh-jid-8337954",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8337954/?gh_jid=8337954",
+      "title": "Staff Product Manager, Metering and Attribution",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Revenue Engineering builds the platform that measures how customers use Datadog and turns that measurement into usage and cost data they can act on. Every product Datadog ships is metered here. Every customer who wants to see which team, service, or business unit drove their usage sees it through this layer. As a Staff Product Manager for Metering and Cost Attribution , you will own product direction for that platform. You will set the standard for how usage is measured, attributed, and presented across Datadog. The role starts with tagging: the mechanism customers use to attribute usage to owners inside their organization, and the foundation that cost allocation, chargeback, quotas, and governance build on. From there you will shape the metering capabilities that new pricing and packaging",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product management",
+        "product",
+        "data"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8174592-gh-jid-8174592",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8174592/?gh_jid=8174592",
+      "title": "Staff Product Manager - Self Improving Software",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "As a Staff Product Manager on Datadog's Self-Improving Products team, you will take a new product family from zero to one: a closed loop that watches how a customer's software and its users behave, ranks what is worth changing, proposes the change, proves whether it worked, and carries the result into the next cycle. Datadog already holds every piece this product needs, including behavioral data from Product Analytics and Session Replay, full-stack telemetry from APM, Log Management, Error Tracking, and Continuous Profiler, rollout control through Feature Flags and Experimentation, and a coding agent in Bits AI Dev Agent that opens verified pull requests from production signal. You will own assembling these into one product where the loop closes on its own. This is founding work with no pr",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "product management",
+        "product",
+        "data"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8360403-gh-jid-8360403",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8360403/?gh_jid=8360403",
+      "title": "Talent Engagement Marketing Manager",
+      "company": "Datadog",
+      "locationText": "Dublin, Ireland; Paris, France",
+      "country": "France",
+      "city": "Dublin",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Help Datadog reach and engage priority talent through targeted campaigns, programmes and experiences. In this hands-on role, you will build relationships with internal and external audiences and help people connect with relevant opportunities at Datadog.. You will own agreed programmes from planning through delivery and evaluation. Working with the Director of Employer Brand, your regional counterpart in NYC, Recruiting, Employer Brand and Content, and Growth Marketing, you will turn hiring priorities into focused campaigns, useful experiences and clear next steps for participants. Redesigning programme delivery through AI-native, agentic workflows is a core responsibility. You will turn effective approaches into regular practice and demonstrate improvements in quality, speed and delivery ",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "business recruiting",
+        "marketing"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8434672-gh-jid-8434672",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8434672/?gh_jid=8434672",
+      "title": "Talent Engagement Marketing Manager",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "Help Datadog reach and engage priority talent through targeted campaigns, programs and experiences. In this hands-on role, you will build relationships with internal and external audiences and help people connect with relevant opportunities at Datadog. You will own agreed programs from planning through delivery and evaluation. Working with the Director of Employer Brand, your regional counterpart in Europe, Recruiting, Employer Brand and Content, and Growth Marketing, you will turn hiring priorities into focused campaigns, useful experiences and clear next steps for participants. Redesigning program delivery through AI-native, agentic workflows is a core responsibility. You will turn effective approaches into regular practice and demonstrate improvements in quality, speed and delivery capa",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "business recruiting",
+        "marketing"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8144018-gh-jid-8144018",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8144018/?gh_jid=8144018",
+      "title": "Technical Program Manager II",
+      "company": "Datadog",
+      "locationText": "New York, New York, USA",
+      "country": "USA",
+      "city": "New York",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "TPMs at Datadog see the problems hiding between teams, engineer away the work that shouldn’t require humans, and drive the company’s most technically complex and consequential bets to completion. About the Role Technical Program Management at Datadog operates at the intersection of engineering depth and organizational reach by driving high priority, cross-functional programs that are too complex and consequential for any single team to own. We partner with engineering on solving deeply technical problems at scale by connecting the people, decisions, and context to move Datadog's most important work forward. We build the systems and automation that make entire classes of program work self-executing. We are in the architecture conversation early, earning trust through technical judgment. We ",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "dev eng",
+        "engineering"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
+    {
+      "id": "careers-datadoghq-com-detail-8268065-gh-jid-8268065",
+      "source": "Datadog",
+      "sourceUrl": "https://careers.datadoghq.com/product-management/",
+      "url": "https://careers.datadoghq.com/detail/8268065/?gh_jid=8268065",
+      "title": "Technical Program Manager, Technical Solutions",
+      "company": "Datadog",
+      "locationText": "Boston, Massachusetts, USA; New York, New York, USA; San Francisco, California, USA",
+      "country": "USA",
+      "city": "Boston",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "We are seeking a motivated and experienced Technical Program Manager to join Datadog’s Technical Solutions organization. This organization is made up of 1,200+ customer-facing technical experts around the world — including Sales Engineers, Technical Account Managers, Support Engineers, and Solution Architects — who work with prospects and customers throughout their journey with Datadog to deliver outstanding experiences and drive growth through product adoption. As a Technical Program Manager, you will lead and support a variety of technical programs that help these customer-facing teams work more effectively. Depending on the needs of the organization, this could include programs related to internal tooling, process improvement, knowledge and content systems, or other cross-functional ini",
+      "descriptionQuality": "full",
+      "tags": [
+        "saas",
+        "observability",
+        "ai",
+        "technical solutions operations",
+        "marketing",
+        "sales"
+      ],
+      "sourceHistory": [
+        "Datadog"
+      ]
+    },
     {
       "id": "job-boards-greenhouse-io-canonical-jobs-7836561",
       "source": "Canonical",
@@ -34,6 +1435,70 @@
       ],
       "sourceHistory": [
         "Canonical"
+      ]
+    },
+    {
+      "id": "jobs-ashbyhq-com-preply-715c540e-a1bf-42a1-8994-1ab284cefcab",
+      "source": "Preply",
+      "sourceUrl": "https://preply.com/en/careers",
+      "url": "https://jobs.ashbyhq.com/preply/715c540e-a1bf-42a1-8994-1ab284cefcab",
+      "title": "Senior Product Manager - B2B",
+      "company": "Preply",
+      "locationText": "Barcelona",
+      "country": "Barcelona",
+      "city": "",
+      "workModel": "remote",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "WE POWER PEOPLE’S PROGRESS. At Preply, we create life-changing learning experiences. We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing. We’ve reached unicorn status with a $150M Series D, accelerating our vision to transform education. Today 150,000+ tutors teach 90+ languages to learners in 180 countries - and we’re only getting started. Our philosophy internally mirrors how we think about our product: human-led and AI-enabled. Our people bring the creativity and judgement to decide which challenges to tackle and what to build, while our AI-native practices help us move faster. Joining Preply means building a platform that connects millions of learners and tutors around the world, so more people can turn learn",
+      "descriptionQuality": "full",
+      "tags": [
+        "consumer",
+        "edtech",
+        "marketplace",
+        "product management · product management",
+        "product",
+        "ai"
+      ],
+      "sourceHistory": [
+        "Preply"
+      ]
+    },
+    {
+      "id": "jobs-ashbyhq-com-preply-f0c9f75f-fbb4-418e-b912-15245c4ac7b5",
+      "source": "Preply",
+      "sourceUrl": "https://preply.com/en/careers",
+      "url": "https://jobs.ashbyhq.com/preply/f0c9f75f-fbb4-418e-b912-15245c4ac7b5",
+      "title": "Senior Product Manager - B2B",
+      "company": "Preply",
+      "locationText": "London",
+      "country": "London",
+      "city": "",
+      "workModel": "remote",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "WE POWER PEOPLE’S PROGRESS. At Preply, we create life-changing learning experiences. We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing. We’ve reached unicorn status with a $150M Series D, accelerating our vision to transform education. Today 150,000+ tutors teach 90+ languages to learners in 180 countries - and we’re only getting started. Our philosophy internally mirrors how we think about our product: human-led and AI-enabled. Our people bring the creativity and judgement to decide which challenges to tackle and what to build, while our AI-native practices help us move faster. Joining Preply means building a platform that connects millions of learners and tutors around the world, so more people can turn learn",
+      "descriptionQuality": "full",
+      "tags": [
+        "consumer",
+        "edtech",
+        "marketplace",
+        "product management · product management",
+        "product",
+        "ai"
+      ],
+      "sourceHistory": [
+        "Preply"
       ]
     },
     {
@@ -189,69 +1654,6 @@
       ]
     },
     {
-      "id": "careers-datadoghq-com-detail-8471177-gh-jid-8471177",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8471177/?gh_jid=8471177",
-      "title": "Partner Marketing Manager - Technology Partnerships",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-15",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog is seeking a Partner Marketing Manager, Technology Partnerships to lead co-marketing programs with our Independent Software Vendor (ISV) and frontier AI lab partners. In this role, you will be the primary marketing counterpart to our Technology Partnerships team, owning strategy and execution for joint marketing programs, launches, and co-sell campaigns with the technology companies our customers build on and alongside, including leading model providers. This is a highly cross-functional individual contributor role that requires equal comfort with big-picture strategy and day-to-day execution. You will be responsible for planning and running joint marketing programs, driving awareness and adoption of partner integrations, and developing AI-powered processes that increase the effici",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "partner marketing",
-        "marketing"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-7759965-gh-jid-7759965",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/7759965/?gh_jid=7759965",
-      "title": "Product Marketing Manager",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "unknown",
-      "postedDate": "2026-12-15",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Are you passionate about solving the technical problems that developers face on a daily basis? Are you looking for a place where you can grow your product marketing career and put your own stamp on how work gets done in the future? Datadog’s Product Marketing Managers get to work across new products and features that are mission critical to our customers' success and impact all areas of the business to help move Datadog forward. You’ll own go-to-market strategy for a portion of Datadog’s solutions, crafting narratives tailored for customers migrating to the cloud, and partnering closely with Datadog’s product, marketing, and sales teams to drive growth. This is a high-impact opportunity to scale Datadog’s product suite. At Datadog, we place value in our office culture - the relationships a",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product marketing",
-        "marketing",
-        "sales"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
       "id": "vinoempleo-es-trabajo-delegado-tecnico-comercial-para-sector-de-cataluna",
       "source": "VinoEmpleo",
       "sourceUrl": "https://vinoempleo.es/jobs/",
@@ -398,14 +1800,14 @@
       ]
     },
     {
-      "id": "www-mews-com-en-careers-jobs-5072515101-gh-jid-5072515101",
+      "id": "www-mews-com-en-careers-jobs-5072518101-gh-jid-5072518101",
       "source": "Mews",
       "sourceUrl": "https://www.mews.com/en/careers",
-      "url": "https://www.mews.com/en/careers/jobs/5072515101?gh_jid=5072515101",
+      "url": "https://www.mews.com/en/careers/jobs/5072518101?gh_jid=5072518101",
       "title": "Manager, Lifecycle Marketing",
       "company": "Mews",
-      "locationText": "France; Germany; Ireland; Spain; Sweden; United Kingdom",
-      "country": "France; Germany; Ireland; Spain; Sweden; United Kingdom",
+      "locationText": "United States",
+      "country": "United States",
       "city": "",
       "workModel": "unknown",
       "contractType": "unknown",
@@ -428,14 +1830,14 @@
       ]
     },
     {
-      "id": "www-mews-com-en-careers-jobs-5072518101-gh-jid-5072518101",
+      "id": "www-mews-com-en-careers-jobs-5072515101-gh-jid-5072515101",
       "source": "Mews",
       "sourceUrl": "https://www.mews.com/en/careers",
-      "url": "https://www.mews.com/en/careers/jobs/5072518101?gh_jid=5072518101",
+      "url": "https://www.mews.com/en/careers/jobs/5072515101?gh_jid=5072515101",
       "title": "Manager, Lifecycle Marketing",
       "company": "Mews",
-      "locationText": "United States",
-      "country": "United States",
+      "locationText": "France; Germany; Ireland; Spain; Sweden; United Kingdom",
+      "country": "France; Germany; Ireland; Spain; Sweden; United Kingdom",
       "city": "",
       "workModel": "unknown",
       "contractType": "unknown",
@@ -611,6 +2013,60 @@
       ]
     },
     {
+      "id": "enojobs-online-wine-jobs-vintage-winemaker-2027",
+      "source": "EnoJobsOnline",
+      "sourceUrl": "https://enojobs.online/jobs-vacancies/",
+      "url": "https://enojobs.online/wine-jobs/vintage-winemaker-2027/",
+      "title": "Vintage Winemaker — 2027",
+      "company": "Oscar Oliveras",
+      "locationText": "",
+      "country": "",
+      "city": "",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-13",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "",
+      "descriptionQuality": "summary",
+      "tags": [
+        "wine"
+      ],
+      "sourceHistory": [
+        "EnoJobsOnline"
+      ]
+    },
+    {
+      "id": "enojobs-online-wine-jobs-vintage-cellar-hand-2027-7",
+      "source": "EnoJobsOnline",
+      "sourceUrl": "https://enojobs.online/jobs-vacancies/",
+      "url": "https://enojobs.online/wine-jobs/vintage-cellar-hand-2027-7/",
+      "title": "Vintage Cellar Hand – 2027",
+      "company": "Oscar Oliveras",
+      "locationText": "",
+      "country": "",
+      "city": "",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-13",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "",
+      "descriptionQuality": "summary",
+      "tags": [
+        "wine"
+      ],
+      "sourceHistory": [
+        "EnoJobsOnline"
+      ]
+    },
+    {
       "id": "vinoempleo-es-trabajo-auxiliar-de-laboratorio",
       "source": "VinoEmpleo",
       "sourceUrl": "https://vinoempleo.es/jobs/",
@@ -635,6 +2091,33 @@
       ],
       "sourceHistory": [
         "VinoEmpleo"
+      ]
+    },
+    {
+      "id": "enojobs-online-wine-jobs-head-sommelier-luxury-cruise-ships",
+      "source": "EnoJobsOnline",
+      "sourceUrl": "https://enojobs.online/jobs-vacancies/",
+      "url": "https://enojobs.online/wine-jobs/head-sommelier-luxury-cruise-ships/",
+      "title": "Head Sommelier – Luxury cruise ships",
+      "company": "Oscar Oliveras",
+      "locationText": "",
+      "country": "",
+      "city": "",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-11",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "",
+      "descriptionQuality": "summary",
+      "tags": [
+        "wine"
+      ],
+      "sourceHistory": [
+        "EnoJobsOnline"
       ]
     },
     {
@@ -667,1229 +2150,6 @@
       ],
       "sourceHistory": [
         "N26"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8400585-gh-jid-8400585",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8400585/?gh_jid=8400585",
-      "title": "Art Director - Brand",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog’s brand is entering a new chapter, and we’re looking for an Art Director who can help bring it to life at scale. You’ll build the foundational brand systems behind each of our major areas of work, including events, campaigns, product marketing, and digital, so our team, vendors, and partners across the company can move quickly and independently while staying unmistakably Datadog. You’ll take a brief, develop strong concepts, and pitch them with clarity and confidence, then turn the chosen direction into the components, templates, and guidelines that let it scale. This is a highly collaborative role that is equal parts art director and hands-on designer: you’ll set art direction for your area of work, lead a team of brand designers, and do the work alongside them. You’ll partner clo",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "creative marketing",
-        "digital",
-        "marketing"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8238495-gh-jid-8238495",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8238495/?gh_jid=8238495",
-      "title": "Compensation Program Manager",
-      "company": "Datadog",
-      "locationText": "Boston, Massachusetts, USA; New York, New York, USA; San Francisco, California, USA",
-      "country": "USA",
-      "city": "Boston",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "unknown",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "The Team: At Datadog, People Operations is more than just human resources—it’s a data-driven team dedicated to constantly improving the way we hire, develop, and support our most valuable asset: our people. Our People team are strategic problem solvers who work closely with leadership and employees to ensure that Datadog keeps scaling smoothly and remains a great place to work. The Opportunity: As a Compensation Program Manager, you will combine compensation expertise, program management, analytics, systems thinking, and stakeholder management to help build and scale our compensation programs. You will own critical compensation processes from strategy and design through execution, communications, enablement, and continuous improvement. This role is ideal for someone who enjoys both strateg",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "people",
-        "data"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8430192-gh-jid-8430192",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8430192/?gh_jid=8430192",
-      "title": "Curriculum Manager, Product",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog is looking for a Curriculum Manager to build and manage the product curriculum that teaches our global Sales and CS teams to understand, position, and demo Datadog’s products, from core observability to new launches and emerging products. Reporting to the Senior Manager, Sales Enablement Curriculum, you’ll work across a cross-functional Enablement team and Product Marketing to build learning experiences that hold up in front of customers: objectives, practice, assessment, and the content that carries them. You’ll start from what sellers need to do with a product, not what the product can do, and make sure every learning experience ties to a real moment in the sales motion. You’ll own the product learning that role-specific journeys draw on, working alongside the curriculum managers",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "gtm enablement",
-        "marketing",
-        "sales"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8242795-gh-jid-8242795",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8242795/?gh_jid=8242795",
-      "title": "Event Marketing Manager - Global Sponsorships (NAMER/LATAM)",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "unknown",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "We are a fast-moving, analytically driven B2B marketing team. We show innovative companies how they can improve their applications and get to market faster. We do hundreds of events, thousands of marketing campaigns, research and evangelize ideas that move our industry forward, and more. We are a team of innovators that take exciting and unexpected ideas and bring them to life – and have fun while doing it! Datadog is seeking an Event Marketing Manager to join our high-performing team and support third-party events and tradeshows across the North America and Latin America regions. As a key member of Datadog's Event Marketing team – the driving force behind our high-impact, experiential marketing programs – you will play a critical role in executing best-in-class events that generate leads,",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "event marketing",
-        "marketing"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-7703553-gh-jid-7703553",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/7703553/?gh_jid=7703553",
-      "title": "Field CTO (Japan)",
-      "company": "Datadog",
-      "locationText": "Tokyo, Japan",
-      "country": "Japan",
-      "city": "Tokyo",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "unknown",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Field CTOはDatadogの社内プロダクトエキスパートとして、Technical Solutions（TS）チームを通じて、見込み顧客への提案活動および既存顧客の成功支援を行い、Datadogのグローバルな成長を支えています。 Field CTOは、Product Solutions Architecture（PSA）組織の一員として、技術的な知見をもとにお客様の経営層や意思決定者に対する信頼できるアドバイザーとして活動します。お客様のビジネス目標とDatadogのプロダクト戦略を結びつけ、デジタルトランスフォーメーションの推進と、双方にとっての持続的な成長の実現に貢献します。 Datadogのさらなる事業拡大に伴い、日本市場全体のGo-To-Market（GTM）における技術戦略をリードするField CTOポジションを新設します。本ポジションでは、業界におけるリーダーシップの確立（対外発信・エバンジェリズム）、中長期的な戦略的価値提案の推進、ならびに市場におけるプレゼンスの拡大を担っていただきます。 Datadogでは、オフィスカルチャーを大切にしています。オフィスで築かれる人間関係やコラボレーション、そしてそこから生まれる創造性に価値を置いています。当社はハイブリッドワーク体制を採用しており、Datadogの社員一人ひとりが自分に最適なワークライフバランスを実現できるようにしています。 What You’ll Do: C-Level: CIO／CTO／CEO／CISOレベルの顧客および見込み顧客のエグゼクティブに対し、戦略的なアドバイザーとして、オブザーバビリティの導入プロセス、投資判断、運用定着に至るまでを戦略的に支援する。 GTM: 顧客とのエンゲージメントを通じて、業界特有のトレンドやその影響・可能性を特定し、Product、GTM、BVA、Archit",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product solutions architecture"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-7526356-gh-jid-7526356",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/7526356/?gh_jid=7526356",
-      "title": "Field CTO (Japan)",
-      "company": "Datadog",
-      "locationText": "Tokyo, Japan",
-      "country": "Japan",
-      "city": "Tokyo",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "We are Datadog's in-house product experts. The Technical Solutions (TS) team enables Datadog's worldwide growth by educating potential clients and ensuring that existing customers are happy and successful. Field CTOs are part of the broader Product Solutions Architecture (PSA) organization, serving as technical multipliers and trusted advisors to our customers' most senior decision makers and key executive stakeholders. They align customer ambitions with Datadog’s technology roadmap, enabling digital transformation while driving sustained growth for both our customers and Datadog. As Datadog continues to scale, we are creating a Field CTO role to lead our GTM technical strategy for the entire Japan region - establishing thought leadership, building the long-term strategic case for Datadog,",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product solutions architecture",
-        "product",
-        "digital"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8261223-gh-jid-8261223",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8261223/?gh_jid=8261223",
-      "title": "Manager I, Engineering - Language Platform",
-      "company": "Datadog",
-      "locationText": "Lisbon, Portugal",
-      "country": "Portugal",
-      "city": "Lisbon",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "unknown",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Application Performance Monitoring (APM) is one of Datadog’s premier products that helps developers see inside complex distributed systems. Our SDKs are both the delivery vehicle for APM and the platform on which all of Datadog’s service and app based products (e.g. Application Security Management, Profiling, Data Stream Monitoring…) are delivered. We believe our SDKs are one of our technical moats and are a key competitive advantage for APM and Datadog more broadly. They’re also open-source. Leading the evolution of our SDKs is a technically demanding and highly collaborative effort. You’ll work with language experts to deliver cutting-edge observability products across our 9 supported languages, with industry leading performance and a world class developer experience. You’ll rethink our ",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "leadership",
-        "data",
-        "engineering"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8260933-gh-jid-8260933",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8260933/?gh_jid=8260933",
-      "title": "Manager I, Engineering - Language Platform",
-      "company": "Datadog",
-      "locationText": "Madrid, Spain; Paris, France",
-      "country": "France",
-      "city": "Madrid",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "unknown",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Application Performance Monitoring (APM) is one of Datadog’s premier products that helps developers see inside complex distributed systems. Our SDKs are both the delivery vehicle for APM and the platform on which all of Datadog’s service and app based products (e.g. Application Security Management, Profiling, Data Stream Monitoring…) are delivered. We believe our SDKs are one of our technical moats and are a key competitive advantage for APM and Datadog more broadly. They’re also open-source. Leading the evolution of our SDKs is a technically demanding and highly collaborative effort. You’ll work with language experts to deliver cutting-edge observability products across our 9 supported languages, with industry leading performance and a world class developer experience. You’ll rethink our ",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "leadership",
-        "data",
-        "engineering"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8102794-gh-jid-8102794",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8102794/?gh_jid=8102794",
-      "title": "Manager I, Engineering - Sensitive Data Scanner",
-      "company": "Datadog",
-      "locationText": "Paris, France",
-      "country": "France",
-      "city": "Paris",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "We’re looking for an Engineering Manager to lead our Sensitive Data Scanner (SDS) Telemetry team. The SDS group’s mission is to be the world’s easiest-to-use tool to discover, classify, manage, and report sensitive data risks across cloud, on-premise, and code environments. This team builds and scales the detection capabilities that scan all telemetry data flowing into Datadog — logs, APM spans, and RUM events — operating in streaming, at processing time, and at very large scale. You’ll lead a small, close-knit team based in Paris, with the opportunity to shape how the team grows as SDS Telemetry’s scope expands. It’s a chance to combine hands-on technical leadership with direct customer and product impact in the security and observability space. At Datadog, we place value in our office cu",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "leadership",
-        "data"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8128810-gh-jid-8128810",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8128810/?gh_jid=8128810",
-      "title": "Manager, Internal Product Analytics",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "unknown",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "The Internal Product Analytics (IPA) team is the analytics backbone of Datadog's Product organization. With over thirty products on a single platform, IPA gives PMs and leadership the data, tooling, platform, and analysis they need to make good decisions. The team owns the recurring analytical work the Product org runs on and builds the AI-first workflows that make that analysis faster and more consistent across the org. As Manager of the Internal Product Analytics team, you will directly manage a team of data analysts, partner closely with the PMs your team serves, and partner with the associated platform engineering teams. You will set the direction for how the team delivers analysis, builds AI-first tooling, and partners across functions. This is a role for someone who works well across",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product management",
-        "data"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8438412-gh-jid-8438412",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8438412/?gh_jid=8438412",
-      "title": "Product Manager II, Open Telemetry",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog is looking for a Product Manager II to help customers run OpenTelemetry collectors at scale. You will own key parts of the Datadog Distribution of OpenTelemetry (DDOT) Collector: how customers deploy it, onboard to it, manage it, and keep it current with upstream releases. DDOT gives customers an upstream-compatible, OpenTelemetry-native way to collect telemetry and send it to Datadog, with the performance, security, and support teams expect from an enterprise distribution. You will set priorities with the Collector engineering team and the OpenTelemetry product lead, and ship them with Fleet Automation, APM, Infrastructure, and go-to-market teams. You will own day-to-day execution for the DDOT Collector with engineering, and help prioritize its work as it takes on more capabilitie",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product management",
-        "product"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8437666-gh-jid-8437666",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8437666/?gh_jid=8437666",
-      "title": "Product Manager II - Real User Monitoring",
-      "company": "Datadog",
-      "locationText": "Paris, France",
-      "country": "France",
-      "city": "Paris",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "unknown",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog Real User Monitoring (RUM) provides deep insight into frontend applications’ availability and performance. With Datadog RUM, customers monitor the health of their user experiences in real time and across all types of devices and frameworks: web, mobile, smartTVs, etc. Their frontend issues are correlated with backend telemetry (traces, logs, infrastructure metrics, database queries, etc.), their synthetic tests, and business data in a single place to quickly identify and troubleshoot issues across their stack. As a Product Manager for RUM, you will build solutions that help customers onboard to RUM and expand usage in the most efficient and scalable way, ensure experience consistency throughout the product, build intelligence based on availability and performance data, and work clo",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product management",
-        "product",
-        "digital",
-        "data"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-7555575-gh-jid-7555575",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/7555575/?gh_jid=7555575",
-      "title": "Product Strategy and Corporate Development Lead, AI",
-      "company": "Datadog",
-      "locationText": "San Francisco, California, USA",
-      "country": "USA",
-      "city": "San Francisco",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog is seeking a highly motivated Senior Corporate Development Lead to drive our AI product strategy, build strong relationships across the founder and VC ecosystem, and support high-impact initiatives including acquisitions, venture investments, and startup partnerships. You will be part of a small, high-visibility team that reports directly to Datadog’s Founder/CEO. The ideal candidate is passionate about AI and developer tools, comfortable rolling up their sleeves, and excited to operate in a fluid, technically demanding environment. You will support evaluations, source promising AI startups, collaborate closely with internal product and engineering leaders, and help position Datadog as the preferred partner for the next generation of founders. This role is ideal for someone who is ",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "corporate development",
-        "engineering"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8011158-gh-jid-8011158",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8011158/?gh_jid=8011158",
-      "title": "Product Strategy and Corporate Development Lead, AI",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog is seeking a highly motivated Senior Corporate Development Lead to drive our AI product strategy, build strong relationships across the founder and VC ecosystem, and support high-impact initiatives including acquisitions, venture investments, and startup partnerships. You will be part of a small, high-visibility team that reports directly to Datadog's Founder/CEO. The ideal candidate is passionate about AI and developer tools, comfortable rolling up their sleeves, and excited to operate in a fluid, technically demanding environment. You will support evaluations, source promising AI startups, collaborate closely with internal product and engineering leaders, and help position Datadog as the preferred partner for the next generation of founders. This role is ideal for someone who is ",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "corporate development",
-        "engineering"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8448593-gh-jid-8448593",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8448593/?gh_jid=8448593",
-      "title": "Program Manager - Technical Solutions Enablement",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "hybrid",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "The Technical Solutions (TS) Enablement team empowers Datadog’s global post-sales organization—including Support, Customer Success, and Sales Engineering—with the skills, tools, and resources they need to deliver world-class customer outcomes. As a TS Enablement Program Manager, you’ll own the design and execution of enablement programs that drive meaningful change across the TS organization. You’ll define strategy, lead cross-functional projects, partner with senior stakeholders, and build the systems, content, and training needed to ensure changes are adopted at scale. At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life har",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "gtm enablement",
-        "marketing",
-        "sales"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8349721-gh-jid-8349721",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8349721/?gh_jid=8349721",
-      "title": "Senior Demand Generation Marketing Manager – Integrated Campaigns",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "hybrid",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog is looking for an experienced Senior Demand Generation Marketing Manager – Integrated Campaigns to strategize and execute full-funnel campaigns for a portfolio of key products. You will act as the bridge between product marketing, sales, and global marketing functions, driving how your products go to market across every channel. Further, you will define the reporting, measurement, and orchestration of these programs and report their pipeline impact to marketing and sales leadership. At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them. What You’ll Do: Build and run integrated campaign plans ",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "demand generation",
-        "marketing",
-        "sales"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8262004-gh-jid-8262004",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8262004/?gh_jid=8262004",
-      "title": "Senior Design Manager - AI Monitoring & Management",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "This team owns what it takes for an organization to trust the AI it runs in production, from the GPU infrastructure that trains and serves models, to the agents and LLM systems built on top of it, to the cost and return those systems deliver to the business. When something fails, this team's work explains why and shows how it's affecting the outcomes customers actually care about. It's a fast-moving space with few established patterns, which gives this team real room to define what best-in-class looks like. As Senior Design Manager, you'll lead a team of four designers across these three connected product areas, going deep enough on the domain (AI training and development workflows, evaluations, GPU infrastructure, agent debugging) to raise the quality bar, sharpen the product point of vie",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product design"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8223855-gh-jid-8223855",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8223855/?gh_jid=8223855",
-      "title": "Senior Design Manager - Design Systems",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "The way products get built is changing. Agents write a growing share of shipped interfaces, designers work in code, and a design system's output is bigger than a component library. At Datadog we're redefining ours for that world, and evolving how the product looks and feels at the same time. DRUIDS is the design system behind every Datadog surface, used daily by more than a hundred designers and thousands of engineers across thirty-plus products. You'll lead the team that owns it: designers and design engineers who set the system's direction, hold the quality bar for what ships, and build the tools that make designing in code the default way to work. The team partners closely with product designers, frontend engineers and PMs across the company. This is a hands-on leadership role in a tech",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product design"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8416965-gh-jid-8416965",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8416965/?gh_jid=8416965",
-      "title": "Senior Director, Growth Marketing",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA; San Francisco, California, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog is seeking a strategic, visionary, and results-driven Senior Director, Growth Marketing to lead customer acquisition and conversion across the full product-led growth funnel - from initial discovery and website engagement through free trial, activation, and conversion to a paying customer. This leader will define the vision, strategy, and operating model for Datadog’s growth marketing programs, spanning organic search (SEO), AI and LLM discoverability (AEO/GEO), trial experience optimization, and lifecycle marketing. They will establish investment priorities, identify new growth opportunities, and drive measurable improvements in customer acquisition, engagement, and conversion. You will shape Datadog’s long-term organic growth strategy, build a culture of data-driven experimentati",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "demand generation",
-        "data",
-        "marketing"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-7583609-gh-jid-7583609",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/7583609/?gh_jid=7583609",
-      "title": "Senior Director, Product Management - Platforms",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog is seeking a Senior Director of Product Management for Platforms to lead the internal platforms that power our global engineering organization. This is both a customer and internal platform leadership role, focused on enabling Datadog customers to maximize value with Datadog but also to enable other Datadog products to build, scale, and operate products efficiently and reliably. In this role, you will bring a combination of technical expertise, product management experience, and a deep understanding of platform and shared capabilities to help Datadog grow its leadership position. You will lead a team of product managers and collaborate with senior leadership in product, engineering and design. Your scope includes driving product features shared across all Datadog but also large-sca",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product management"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8221667-gh-jid-8221667",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8221667/?gh_jid=8221667",
-      "title": "Senior Group Manager, Experience Design",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "As Senior Group Manager of Experience Design on Datadog's Web Experience team, you will lead and grow the Experience Design group while remaining hands-on with the web experiences that matter most to our customers and business. You will manage two designers today and help shape how the team scales over time. You will set a high bar for craft and execution across research, journey mapping, interaction design, prototyping, implementation, and post-launch quality. You will also evolve AI-assisted and code-connected design workflows, partnering closely with Product Marketing, Growth, Web Engineering, and Web Content Engineering to move from ideas to shipped experiences. At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "creative marketing",
-        "digital",
-        "marketing"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8139190-gh-jid-8139190",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8139190/?gh_jid=8139190",
-      "title": "Senior Partner Marketing Manager",
-      "company": "Datadog",
-      "locationText": "Bangalore, India",
-      "country": "India",
-      "city": "Bangalore",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog is seeking a Senior Partner Marketing Manager, India to build and lead our go-to-market strategy with key partners across the India region. In this role, you will be the primary marketing driver for our channel and cloud partner ecosystem in India, working closely with the APJ partner marketing team and Channels & Alliances sales to design a prescriptive, regionally-tailored partner strategy that accelerates pipeline and revenue growth. You will join a growing APJ partner marketing organization — currently made up of an APJ lead based in Singapore and individual contributor managers covering ANZ, ASEAN, Korea, and Tokyo — and play a critical role in scaling Datadog's presence in one of our most strategic growth markets. At Datadog, we place value in our office culture - the relatio",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "partner marketing",
-        "marketing",
-        "sales"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-7947683-gh-jid-7947683",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/7947683/?gh_jid=7947683",
-      "title": "Senior Platform Product Manager - AI SDLC Trusted Throughput",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "As a Senior Platform Product Manager focused on AI SDLC Trusted Throughput, you will define and drive the product strategy for enabling safe, reliable software delivery at AI-native scale across Datadog’s Internal Developer Platform. As AI accelerates development velocity and system complexity, you will help evolve SDLC systems from human-supervised workflows to platforms with built-in safety, observability, and correctness guarantees. You will partner closely with engineering, security, and developer platform teams to improve deployment reliability, operational visibility, and governance while enabling both engineers and AI agents to move quickly with confidence. This role offers the opportunity to shape foundational developer infrastructure and influence how AI-powered software delivery ",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product management",
-        "product",
-        "engineering"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8414413-gh-jid-8414413",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8414413/?gh_jid=8414413",
-      "title": "Senior Platform Product Manager, FinOps",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "hybrid",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "As a Senior Platform Product Manager for FinOps, you will drive the vision, roadmap, and product outcomes for how Datadog understands and acts on its infrastructure costs. Your customers are Datadog's engineers, Finance team and product managers. You will make complex cost data useful in their daily decisions: what changed, why it changed, what happens next, and what to do about it. You will enable intuitive cost allocation, explanation, and forecasting experiences, and connect internal needs with Datadog's Cloud Cost Management product. At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them. What You",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product management",
-        "product",
-        "data"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8267546-gh-jid-8267546",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8267546/?gh_jid=8267546",
-      "title": "Senior Product Manager - Agent Observability",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "As organizations move AI agents from experimentation into production, engineering teams need to understand whether those agents are accurate, reliable, performant, and cost-effective. Datadog Agent Observability helps teams understand, evaluate, and improve AI agents across the development lifecycle. By connecting agent traces and evaluations with full-stack production telemetry, Datadog gives teams the context they need to understand agent behavior and resolve problems quickly. As the Product Manager for Agent Observability, you will own capabilities that help customers develop and operate reliable AI agents. You will spend significant time with customers, learn how they work, identify their most important problems, and translate those insights into a clear product strategy and roadmap. T",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product management",
-        "product"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8028422-gh-jid-8028422",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8028422/?gh_jid=8028422",
-      "title": "Senior Product Manager - Application Performance Monitoring",
-      "company": "Datadog",
-      "locationText": "Paris, France",
-      "country": "France",
-      "city": "Paris",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "At Datadog, we're on a mission to build the best platform in the world for engineers to understand and scale their systems, applications, and teams. We operate at high scale, enabling seamless collaboration and problem-solving among Dev, Ops, and Security teams globally for tens of thousands of companies. Our engineering culture values pragmatism, honesty, and simplicity to solve hard problems the right way. APM at Datadog is on its way to redefine how users interact with their telemetry. We are integrating intelligence directly into troubleshooting workflows to help engineers find root causes faster, navigate complex distributed systems seamlessly, and optimize application performance with minimal cognitive load. APM provides deep visibility from end-user interactions to backend services ",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product management",
-        "product"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8335047-gh-jid-8335047",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8335047/?gh_jid=8335047",
-      "title": "Senior Product Manager, Chat, Video, and Collaboration Integrations",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "As the Senior Product Manager for Chat, Video and Collaboration Integrations, you will own and lead the development of integrations that connect Datadog with the tools engineers use every day, such as Slack, Microsoft Teams, Google Chat, Zoom, Google Meet, ServiceNow, Jira and Linear. You will ensure that teams can receive alerts and notifications, collaborate in channels and meetings, take action on Datadog data, and manage tickets with bi-directional syncing between Datadog and external platforms. Products across Datadog, including Incident Response, Security, Alerting, and Bits AI, use these integrations to meet teams in their existing workflows. Linking these tools with Datadog streamlines communication, accelerates issue resolution, and enhances system visibility. These integrations a",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product management",
-        "product",
-        "data"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8113654-gh-jid-8113654",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8113654/?gh_jid=8113654",
-      "title": "Senior Product Marketing Manager",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Are you passionate about solving the technical problems that developers face on a daily basis? Are you looking for a place where you can grow your product marketing career and put your own stamp on how work gets done in the future? Datadog’s Product Marketing Managers get to work across new products and features that are mission critical to our customers' success and impact all areas of the business to help move Datadog forward. You’ll own go-to-market strategy for a portion of Datadog’s solutions, crafting narratives tailored for customers migrating to the cloud, and partnering closely with Datadog’s product, marketing, and sales teams to drive growth. This is a high-impact opportunity to scale Datadog’s product suite. At Datadog, we place value in our office culture - the relationships a",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product marketing",
-        "marketing",
-        "sales"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8121553-gh-jid-8121553",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8121553/?gh_jid=8121553",
-      "title": "Senior Product Marketing Manager - Incident Response",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA; San Francisco, California, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog Incident Response is an end-to-end incident operations solution native to Datadog’s unified observability and security platform. It brings the entire incident lifecycle — from alert to resolution — together in one place so engineers can respond fast with confidence instead of losing time switching between disconnected monitoring, paging, and incident tools. As a Senior Product Marketing Manager (PMM) - Incident Response, you will develop go-to-market strategy for new products and features, create the content that enables our sales and partner teams, and touch on all areas of the business while helping move Datadog forward. We give our Product Marketing Managers the opportunity to collaborate, investigate, and idealize how we can gear our product strategy to yield the highest result",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product marketing",
-        "marketing",
-        "sales"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8100001-gh-jid-8100001",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8100001/?gh_jid=8100001",
-      "title": "Senior Staff Product Designer, Design Lab",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog is entering a new chapter in how our product looks, feels, and operates. Our Design Lab is defining a new visual direction for the platform, and we’re looking for a Senior Staff Visual Product Designer to help turn that direction into a coherent product experience. Datadog is dense, technical, and used by people working through complex problems—often under real pressure. The challenge is not simply applying a new aesthetic. It is rethinking hierarchy, layout, navigation, interaction, and product patterns so the experience becomes clearer, more cohesive, and more expressive without losing the power our users rely on. This is a hands-on product design leadership role for someone who combines strong visual judgment with deep product and systems thinking. You’ll work alongside visual d",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product design"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8141670-gh-jid-8141670",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8141670/?gh_jid=8141670",
-      "title": "Senior Technical Program Manager",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "TPMs at Datadog see the problems hiding between teams, engineer away the work that shouldn’t require humans, and drive the company’s most technically complex and consequential bets to completion. Technical Program Management at Datadog operates at the intersection of engineering depth and organizational reach by driving high priority, cross-functional programs that are too complex and consequential for any single team to own. We partner with engineering on solving deeply technical problems at scale by connecting the people, decisions, and context to move Datadog's most important work forward. We build the systems and automation that make entire classes of program work self-executing. We are in the architecture conversation early, earning trust through technical judgment. We use AI to surfa",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "dev eng",
-        "engineering"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8335306-gh-jid-8335306",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8335306/?gh_jid=8335306",
-      "title": "Senior UX Researcher, Core Pillars",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog is looking for a Senior UX Researcher to shape strategically important products across Core Pillars. The researcher’s initial focus will be Agent Console, an emerging product area helping teams understand and improve the performance, usage, cost, reliability, and business value of AI agents. As priorities evolve, the role may support other product areas within Core Pillars. You’ll establish a foundational understanding of our users while supporting product and design decisions happening today. This is a high-autonomy individual contributor role for someone who thrives in technically complex, quickly evolving environments and wants to build a durable research program and not simply execute a queue of studies. At Datadog, we place value in our office culture - the relationships and c",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product design"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8350101-gh-jid-8350101",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8350101/?gh_jid=8350101",
-      "title": "Senior Video Editor",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Datadog is the observability and security platform for cloud applications. Engineers at tens of thousands of companies use us to understand what their systems are doing in real time. We are a public company with the pace and ambition of a much smaller one, and we build products for a technical audience that has very little patience for marketing fluff. We are hiring a Senior Video Editor to join our video team and own video end to end — from concept and script through edit, motion, color, and final delivery. You will work across two kinds of content: brand and marketing video (campaigns, customer stories, event films, social and paid cutdowns) and product and technical video (launch films, feature demos, release explainers, conference keynote support). You will partner closely with brand d",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "creative marketing",
-        "marketing"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8337954-gh-jid-8337954",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8337954/?gh_jid=8337954",
-      "title": "Staff Product Manager, Metering and Attribution",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "unknown",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Revenue Engineering builds the platform that measures how customers use Datadog and turns that measurement into usage and cost data they can act on. Every product Datadog ships is metered here. Every customer who wants to see which team, service, or business unit drove their usage sees it through this layer. As a Staff Product Manager for Metering and Cost Attribution , you will own product direction for that platform. You will set the standard for how usage is measured, attributed, and presented across Datadog. The role starts with tagging: the mechanism customers use to attribute usage to owners inside their organization, and the foundation that cost allocation, chargeback, quotas, and governance build on. From there you will shape the metering capabilities that new pricing and packaging",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product management",
-        "product",
-        "data"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8174592-gh-jid-8174592",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8174592/?gh_jid=8174592",
-      "title": "Staff Product Manager - Self Improving Software",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "unknown",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "As a Staff Product Manager on Datadog's Self-Improving Products team, you will take a new product family from zero to one: a closed loop that watches how a customer's software and its users behave, ranks what is worth changing, proposes the change, proves whether it worked, and carries the result into the next cycle. Datadog already holds every piece this product needs, including behavioral data from Product Analytics and Session Replay, full-stack telemetry from APM, Log Management, Error Tracking, and Continuous Profiler, rollout control through Feature Flags and Experimentation, and a coding agent in Bits AI Dev Agent that opens verified pull requests from production signal. You will own assembling these into one product where the loop closes on its own. This is founding work with no pr",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "product management",
-        "product",
-        "data"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8434672-gh-jid-8434672",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8434672/?gh_jid=8434672",
-      "title": "Talent Engagement Marketing Manager",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Help Datadog reach and engage priority talent through targeted campaigns, programs and experiences. In this hands-on role, you will build relationships with internal and external audiences and help people connect with relevant opportunities at Datadog. You will own agreed programs from planning through delivery and evaluation. Working with the Director of Employer Brand, your regional counterpart in Europe, Recruiting, Employer Brand and Content, and Growth Marketing, you will turn hiring priorities into focused campaigns, useful experiences and clear next steps for participants. Redesigning program delivery through AI-native, agentic workflows is a core responsibility. You will turn effective approaches into regular practice and demonstrate improvements in quality, speed and delivery capa",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "business recruiting",
-        "marketing"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8360403-gh-jid-8360403",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8360403/?gh_jid=8360403",
-      "title": "Talent Engagement Marketing Manager",
-      "company": "Datadog",
-      "locationText": "Dublin, Ireland; Paris, France",
-      "country": "France",
-      "city": "Dublin",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Help Datadog reach and engage priority talent through targeted campaigns, programmes and experiences. In this hands-on role, you will build relationships with internal and external audiences and help people connect with relevant opportunities at Datadog.. You will own agreed programmes from planning through delivery and evaluation. Working with the Director of Employer Brand, your regional counterpart in NYC, Recruiting, Employer Brand and Content, and Growth Marketing, you will turn hiring priorities into focused campaigns, useful experiences and clear next steps for participants. Redesigning programme delivery through AI-native, agentic workflows is a core responsibility. You will turn effective approaches into regular practice and demonstrate improvements in quality, speed and delivery ",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "business recruiting",
-        "marketing"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8144018-gh-jid-8144018",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8144018/?gh_jid=8144018",
-      "title": "Technical Program Manager II",
-      "company": "Datadog",
-      "locationText": "New York, New York, USA",
-      "country": "USA",
-      "city": "New York",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "unknown",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "TPMs at Datadog see the problems hiding between teams, engineer away the work that shouldn’t require humans, and drive the company’s most technically complex and consequential bets to completion. About the Role Technical Program Management at Datadog operates at the intersection of engineering depth and organizational reach by driving high priority, cross-functional programs that are too complex and consequential for any single team to own. We partner with engineering on solving deeply technical problems at scale by connecting the people, decisions, and context to move Datadog's most important work forward. We build the systems and automation that make entire classes of program work self-executing. We are in the architecture conversation early, earning trust through technical judgment. We ",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "dev eng",
-        "engineering"
-      ],
-      "sourceHistory": [
-        "Datadog"
-      ]
-    },
-    {
-      "id": "careers-datadoghq-com-detail-8268065-gh-jid-8268065",
-      "source": "Datadog",
-      "sourceUrl": "https://careers.datadoghq.com/product-management/",
-      "url": "https://careers.datadoghq.com/detail/8268065/?gh_jid=8268065",
-      "title": "Technical Program Manager, Technical Solutions",
-      "company": "Datadog",
-      "locationText": "Boston, Massachusetts, USA; New York, New York, USA; San Francisco, California, USA",
-      "country": "USA",
-      "city": "Boston",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-12-11",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "We are seeking a motivated and experienced Technical Program Manager to join Datadog’s Technical Solutions organization. This organization is made up of 1,200+ customer-facing technical experts around the world — including Sales Engineers, Technical Account Managers, Support Engineers, and Solution Architects — who work with prospects and customers throughout their journey with Datadog to deliver outstanding experiences and drive growth through product adoption. As a Technical Program Manager, you will lead and support a variety of technical programs that help these customer-facing teams work more effectively. Depending on the needs of the organization, this could include programs related to internal tooling, process improvement, knowledge and content systems, or other cross-functional ini",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "observability",
-        "ai",
-        "technical solutions operations",
-        "marketing",
-        "sales"
-      ],
-      "sourceHistory": [
-        "Datadog"
       ]
     },
     {
@@ -2320,6 +2580,60 @@
       ]
     },
     {
+      "id": "enojobs-online-wine-jobs-vintage-2027-cellar-hand",
+      "source": "EnoJobsOnline",
+      "sourceUrl": "https://enojobs.online/jobs-vacancies/",
+      "url": "https://enojobs.online/wine-jobs/vintage-2027-cellar-hand/",
+      "title": "Vintage 2027 Cellar Hand",
+      "company": "Oscar Oliveras",
+      "locationText": "",
+      "country": "",
+      "city": "",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-09",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "",
+      "descriptionQuality": "summary",
+      "tags": [
+        "wine"
+      ],
+      "sourceHistory": [
+        "EnoJobsOnline"
+      ]
+    },
+    {
+      "id": "enojobs-online-wine-jobs-operario-a-de-bodega-vendimia-2027",
+      "source": "EnoJobsOnline",
+      "sourceUrl": "https://enojobs.online/jobs-vacancies/",
+      "url": "https://enojobs.online/wine-jobs/operario-a-de-bodega-vendimia-2027/",
+      "title": "Operario/a de bodega — Vendimia 2027",
+      "company": "Oscar Oliveras",
+      "locationText": "",
+      "country": "",
+      "city": "",
+      "workModel": "unknown",
+      "contractType": "fixed_term",
+      "seniority": "unknown",
+      "postedDate": "2026-12-09",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "",
+      "descriptionQuality": "summary",
+      "tags": [
+        "wine"
+      ],
+      "sourceHistory": [
+        "EnoJobsOnline"
+      ]
+    },
+    {
       "id": "explore-jobs-netflix-net-careers-job-790319981352",
       "source": "Netflix",
       "sourceUrl": "https://jobs.netflix.com/careers/product",
@@ -2474,6 +2788,33 @@
       ]
     },
     {
+      "id": "enojobs-online-wine-jobs-wine-director-winery-viticulture-hambledon-estate-uk",
+      "source": "EnoJobsOnline",
+      "sourceUrl": "https://enojobs.online/jobs-vacancies/",
+      "url": "https://enojobs.online/wine-jobs/wine-director-winery-viticulture-hambledon-estate-uk/",
+      "title": "Wine Director – Winery & Viticulture, Hambledon Estate UK",
+      "company": "Wine Network Consulting Pty Amber Mitchell",
+      "locationText": "",
+      "country": "",
+      "city": "",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
+      "postedDate": "2026-12-06",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "",
+      "descriptionQuality": "summary",
+      "tags": [
+        "wine"
+      ],
+      "sourceHistory": [
+        "EnoJobsOnline"
+      ]
+    },
+    {
       "id": "vinoempleo-es-trabajo-delegado-a-comercial-nacional-vino-embotellado-2",
       "source": "VinoEmpleo",
       "sourceUrl": "https://vinoempleo.es/jobs/",
@@ -2528,6 +2869,62 @@
       ],
       "sourceHistory": [
         "VinoEmpleo"
+      ]
+    },
+    {
+      "id": "enojobs-online-wine-jobs-viticulturist-wingerdboukundige",
+      "source": "EnoJobsOnline",
+      "sourceUrl": "https://enojobs.online/jobs-vacancies/",
+      "url": "https://enojobs.online/wine-jobs/viticulturist-wingerdboukundige/",
+      "title": "Viticulturist – Wingerdboukundige",
+      "company": "Oscar Oliveras",
+      "locationText": "",
+      "country": "",
+      "city": "",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-04",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "",
+      "descriptionQuality": "summary",
+      "tags": [
+        "wine"
+      ],
+      "sourceHistory": [
+        "EnoJobsOnline"
+      ]
+    },
+    {
+      "id": "enojobs-online-wine-jobs-sales-and-marketing-representative",
+      "source": "EnoJobsOnline",
+      "sourceUrl": "https://enojobs.online/jobs-vacancies/",
+      "url": "https://enojobs.online/wine-jobs/sales-and-marketing-representative/",
+      "title": "Sales and Marketing Representative",
+      "company": "Oscar Oliveras",
+      "locationText": "",
+      "country": "",
+      "city": "",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "unknown",
+      "postedDate": "2026-12-04",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "",
+      "descriptionQuality": "summary",
+      "tags": [
+        "wine",
+        "marketing",
+        "sales"
+      ],
+      "sourceHistory": [
+        "EnoJobsOnline"
       ]
     },
     {
@@ -4601,40 +4998,6 @@
       ]
     },
     {
-      "id": "jobs-smartrecruiters-com-nexthink-744000159929295",
-      "source": "Nexthink",
-      "sourceUrl": "https://nexthink.com/company/careers/jobs",
-      "url": "https://jobs.smartrecruiters.com/Nexthink/744000159929295",
-      "title": "Marketing & Sales Operations Lead",
-      "company": "Nexthink",
-      "locationText": "Boston, MA, United States",
-      "country": "United States",
-      "city": "Boston",
-      "workModel": "unknown",
-      "contractType": "unknown",
-      "seniority": "senior",
-      "postedDate": "2026-11-05",
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "isExpired": false,
-      "salary": null,
-      "description": "Our Marketing & Sales Operations Lead will be an integral member of our Revenue Operations team, partnering with Marketing, Business Systems Transformation and Finance as needed to support the Go-To-Market insights, CRM System updates, Data accuracy and driving operational initiatives to drive Pipeline and ultimately ARR growth. This role will support hands on the decisions that shape how we define and measure success in our GTM approach: how efficient we are in our campaigns, channels, events, and pipeline generation. You sit at the intersection of Marketing, Revenue Operations, Sales and Systems: close enough to systems to fix a broken process or data structure and close enough to the business to tell a CMO why pipeline coverage or campaign result comes short in a specific segment. You d",
-      "descriptionQuality": "full",
-      "tags": [
-        "saas",
-        "analytics",
-        "sales operations",
-        "computer software",
-        "digital",
-        "data",
-        "marketing",
-        "sales"
-      ],
-      "sourceHistory": [
-        "Nexthink"
-      ]
-    },
-    {
       "id": "jobs-conobycasula-es-jobs-8663399-coordinador-a-equipo-enoturismo",
       "source": "cOnO Consultores by Casula",
       "sourceUrl": "https://jobs.conobycasula.es/jobs",
@@ -5285,6 +5648,35 @@
       "workModel": "unknown",
       "contractType": "unknown",
       "seniority": "unknown",
+      "postedDate": null,
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "isExpired": false,
+      "salary": null,
+      "description": "",
+      "descriptionQuality": "summary",
+      "tags": [
+        "saas",
+        "hr",
+        "marketing"
+      ],
+      "sourceHistory": [
+        "Factorial"
+      ]
+    },
+    {
+      "id": "careers-factorialhr-com-job-posting-head-of-marketing-growth-uk-317364",
+      "source": "Factorial",
+      "sourceUrl": "https://careers.factorialhr.com/#jobs",
+      "url": "https://careers.factorialhr.com/job_posting/head-of-marketing-growth-uk-317364",
+      "title": "Head Of Marketing Growth Uk",
+      "company": "Factorial",
+      "locationText": "",
+      "country": "",
+      "city": "",
+      "workModel": "unknown",
+      "contractType": "unknown",
+      "seniority": "senior",
       "postedDate": null,
       "firstSeen": "2026-12-16",
       "lastChecked": "2026-12-16",
